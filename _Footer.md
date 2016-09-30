@@ -1,1 +1,1 @@
-[GitHub] Copyright 2016
+[[Copyright|internal-ref]] Copyright 2016
