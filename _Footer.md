@@ -1,1 +1,1 @@
-[[Copyright|internal-ref]] Copyright 2016
+[[Tuto|Tuto]] Copyright 2016
